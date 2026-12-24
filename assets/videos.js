@@ -47,7 +47,7 @@ window.VIDEOS={
    "This is how a Super Admin publishes the Final SPI. Students see it straight away, so check first.",
    "Open the Final SPI tab.",
    "Each row is a batch. Look at the Final Skill Assessment column. 5 of 5 means every course had its final.",
-   "Check the SPI method. Full counts all four assessments. FSA only counts just the final.",
+   "Check the SPI method. This semester it must be FSA only. Quizzes and attendance do not count.",
    "Click Open on the batch.",
    "Click Preview. Nothing is saved, and students see nothing.",
    "Check how many students got an SPI, and how many have a Skill Debt.",
@@ -86,15 +86,15 @@ window.VIDEOS={
   ]
  },
  "student-progress": {
-  "seconds": 45,
+  "seconds": 44,
   "words": [
    "This is your SPI progress report. It shows how your semester is going so far.",
    "Check the semester here. You can open the menu to see an earlier one.",
-   "Your SPI score says In Progress until every assessment is complete and the result is published.",
-   "Next, look at your attendance. You need 80% or more in every course.",
+   "Your SPI score says In Progress until your result is published.",
+   "Next, look at your attendance. The target is 80% or more in every course.",
    "Needs Attention tells you which courses need work. Click View Details to open the list.",
    "These are the courses to work on first. Now let us close this.",
-   "Then go through the courses one by one. A quiz average below 50% earns nothing for that part.",
+   "Then go through the courses one by one. This semester, only the Final Skill Assessment counts for your SPI.",
    "Upcoming or Awaited means it has not happened yet. It is not a zero."
   ]
  },
