@@ -15,6 +15,7 @@ Open `index.html` in a browser. Nothing needs to be installed.
 | `assets/content.js` | All tasks, roles, flows, glossary, troubleshooting and questions |
 | `assets/app.js` | The Home, What SPI is and How the score works pages, search and navigation |
 | `assets/shots.js` | Pictures and the position of their numbered boxes |
+| `assets/videos.js`, `assets/video/` | The videos, their length and their words |
 | `assets/img/` | The pictures |
 | `assets/style.css` | Colours and layout |
 
